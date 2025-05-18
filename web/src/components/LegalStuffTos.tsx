@@ -4,7 +4,7 @@ export const LegalStuffTos = () => {
     return (
         <section
             className="lg:mb-16 w-full flex flex-col justify-center items-center bg-bgDark1"
-            id="youtube"
+            id="tos"
         >
             <div className="shape-divider-bottom-1665696614">
                 <svg
@@ -52,13 +52,13 @@ export const LegalStuffTos = () => {
                         <i className="text-secondaryText leading-loose">
                             Last updated 15th August 2024
                         </i>
-                        {/* <button
+                        <button
                             className="w-[210px] h-12 contained-button mr-10 "
-                            onClick={() => setIsModalOpen(true)} // TODO: Add the invite link for the bot
+                            onClick={() => window.open("/invite/bot", "_blank")}
                             aria-label="Get started"
                         >
                             Get Started
-                        </button> */}
+                        </button>
                     </div>
                 </div>
             </motion.div>
